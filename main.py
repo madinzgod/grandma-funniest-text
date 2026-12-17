@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Dear, the doctor said walk 10,000 steps, so I hid the TV remote "
-    "in the attic and let your grandpa do my cardio."
+    "Honey, I accidentally liked my ex from 1962 on Facebook, so I "
+    "told your grandpa it was a prayer request. -Grandma"
 )
 
 assert 1 <= len(LINE) <= 120, len(LINE)
