@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Honey, I accidentally liked my ex from 1962 on Facebook, so I "
-    "told your grandpa it was a prayer request. -Grandma"
+    "Sweetie, the church ladies think I pray the rosary at bingo, but "
+    "I'm counting which of their husbands still has teeth."
 )
 
 assert 1 <= len(LINE) <= 120, len(LINE)
