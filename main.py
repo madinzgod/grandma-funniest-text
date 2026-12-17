@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Honey, I changed my will: most visits wins the house. "
-    "Your cousins are suddenly VERY religious. -Grandma"
+    "Honey, I faked my funeral rehearsal to see who'd cry. "
+    "Your uncle brought a realtor. Out of the will. -Grandma"
 )
 
 assert 1 <= len(LINE) <= 120, len(LINE)
