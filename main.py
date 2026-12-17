@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Sweetie, the church ladies think I pray the rosary at bingo, but "
-    "I'm counting which of their husbands still has teeth."
+    "Dear, I told the scammer I was 25 and single \u2014 now HE sends "
+    "ME wedding money. Bingo's off, I'm engaged! -Grandma"
 )
 
 assert 1 <= len(LINE) <= 120, len(LINE)
